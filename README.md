@@ -4,7 +4,7 @@ Where, and among whom, is physical inactivity highest in the U.S., and does it t
 
 Dashboard with a state map, a bar chart by age and a scatter plot
 
-Open the interactive dashboard
+Open the interactive dashboard: https://public.tableau.com/views/NutritionPhysicalActivityandObesity_17944232252610/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 
 What I found
 Inactivity varies widely by state. In 2025, the share of adults with no leisure-time physical activity ranged from 13.0% in Washington, DC to 29.3% in West Virginia. The national figure was 22.3%.
